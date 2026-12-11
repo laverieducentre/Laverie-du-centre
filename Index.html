@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laverie du Centre | Pertuis – 24h/24</title>
+<meta name="description" content="Laverie automatique à Pertuis, 38 place Mirabeau. Lavage de 7,5 à 20 kg, séchage, ouverte 24h/24 et 7j/7.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,sans-serif;color:#17343b;background:#f5f8f7}
+header,section,footer{padding:32px max(6%,calc((100% - 1050px)/2))}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;background:white}
+header strong{font-size:22px}
+a{color:inherit}
+nav a{margin-left:14px}
+.hero{background:#123c43;color:white;padding-top:72px;padding-bottom:72px}
+h1{font-size:clamp(38px,7vw,76px);line-height:1.05;margin:16px 0}
+h2{font-size:32px;line-height:1.2}
+p{max-width:700px}
+.tag{color:#a9ebce;font-weight:bold;letter-spacing:2px}
+.btn{display:inline-block;background:#b7efd5;color:#123c43;padding:14px 24px;border-radius:9px;text-decoration:none;font-weight:700;margin:12px 8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:white;border:1px solid #dce8e5;border-radius:16px;padding:24px}
+.price{font-size:40px;font-weight:800;display:block}
+.muted{color:#50696c}
+.pro{background:#e0efea}
+footer{background:#123c43;color:white;font-size:14px}
+@media(max-width:600px){
+header{display:block}
+nav a{margin:0 14px 0 0}
+nav{margin-top:8px}
+}
+header{justify-content:center;flex-direction:column;text-align:center}
+.hero{text-align:center;background:linear-gradient(135deg,#123c43,#286b69)}
+.hero p{margin:20px auto}
+.hero h1{margin:20px auto}
+form{display:grid;gap:12px;max-width:650px}
+label{font-weight:600}
+input,textarea,select{display:block;width:100%;padding:12px;border:1px solid #a4bdb8;border-radius:8px;font:inherit}
+button{border:0;cursor:pointer;font:inherit}
+</style>
+</head>
+<body>
+
+<header>
+<strong>LAVERIE DU CENTRE</strong>
+<nav>
+<a href="#tarifs">Tarifs</a>
+<a href="#pros">Professionnels</a>
+<a href="#acces">Accès</a>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<span class="tag">PERTUIS · OUVERT 24H/24 · 7J/7</span>
+<h1>Proprement libre.</h1>
+<p>Votre laverie automatique en plein centre de Pertuis. Des machines de différentes capacités pour le linge du quotidien, les grandes lessives et les couettes.</p>
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=38+place+Mirabeau+84120+Pertuis+France">Itinéraire GPS</a>
+<a class="btn" href="#tarifs">Voir les tarifs</a>
+<div style="text-align:right;color:#ffbf69;font-size:20px;font-weight:700;margin-top:24px">🥤 Boissons fraîches &amp; confiseries</div>
+</section>
+
+<section id="tarifs">
+<h2>Choisissez votre machine</h2>
+<div class="grid">
+<article class="card">
+<h3>7,5 kg</h3>
+<span class="price">5 €</span>
+<p>Linge du quotidien.</p>
+</article>
+<article class="card">
+<h3>16 kg</h3>
+<span class="price">8 €</span>
+<p>Grandes lessives.</p>
+</article>
+<article class="card">
+<h3>20 kg</h3>
+<span class="price">10 €</span>
+<p>Couettes et linge volumineux, selon les consignes textiles.</p>
+</article>
+</div>
+<p class="muted">Cinq lave-linge et deux sèche-linge à votre disposition. Tarifs de séchage affichés sur place.</p>
+</section>
+
+<section class="pro" id="pros">
+<h2>Professionnels, gagnez du temps</h2>
+<p>Conciergeries, hébergements, salons de coiffure et entreprises : profitez de machines grande capacité en libre-service, accessibles à toute heure.</p>
+<h3>Demandez une offre professionnelle</h3>
+<form id="contact">
+<label>Entreprise
+<input name="entreprise" required>
+</label>
+<label>Nom
+<input name="nom" required>
+</label>
+<label>E-mail
+<input name="email" type="email" required>
+</label>
+<label>Téléphone
+<input name="telephone" type="tel">
+</label>
+<label>Volume de linge estimé par semaine
+<input name="volume" placeholder="Ex. 30 kg">
+</label>
+<label>Votre demande
+<textarea name="message" rows="4" required></textarea>
+</label>
+<button class="btn" type="submit">Préparer mon e-mail</button>
+<small>Votre messagerie s’ouvrira avec votre demande préremplie. Vous devrez confirmer l’envoi.</small>
+</form>
+</section>
+
+<section id="acces">
+<h2>Retrouvez-nous au cœur de Pertuis</h2>
+<p>
+<strong>Laverie du Centre</strong><br>
+38 place Mirabeau<br>
+84120 Pertuis<br>
+Ouvert tous les jours, 24 heures sur 24.
+</p>
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=38+place+Mirabeau+84120+Pertuis+France">Itinéraire GPS</a>
+</section>
+</main>
+
+<footer>
+Laverie du Centre · Pertuis<br>
+Maquette de site — mentions légales et coordonnées de l’exploitant à compléter avant publication.
+</footer>
+
+<script>
+document.getElementById('contact').addEventListener('submit',function(e){
+e.preventDefault();
+const d=new FormData(this);
+const b=Array.from(d.entries()).map(([k,v])=>k+': '+v).join('\n');
+location.href='mailto:taxidevillelaure@gmail.com?subject='+encodeURIComponent('Demande professionnelle – Laverie du Centre')+'&body='+encodeURIComponent(b);
+});
+</script>
+
+</body>
+</html>
